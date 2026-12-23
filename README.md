@@ -12,7 +12,7 @@ A NodeJS script to Convert ChromeGo Proxies
 
 ### 订阅链接：
 
-> 本项目已配置 Github Actions 自动运行，最近提取于：`UTC 2026-12-23 13:05:12`
+> 本项目已配置 Github Actions 自动运行，最近提取于：`UTC 2026-12-24 02:45:23`
 
 - Clash Meta (不带 WARP):
 
